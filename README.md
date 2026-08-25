@@ -2,7 +2,7 @@
 
 解决 niri/Wayland 下 flatpak 腾讯会议共享屏幕时 `Start` 早于 `SelectSources` 响应到达，导致 portal 以 `Sources not selected` 拒绝、无法共享屏幕的问题。
 
-与 [wemeet-xdp-compat](../wemeet-xdp-compat)（修改 `xdg-desktop-portal` 服务端源码）不同，本项目在**客户端**用 `LD_PRELOAD` 劫持 libdbus，无需替换或冻结系统 portal 包。
+与 [wemeet-xdp-compat](https://github.com/DoraemonMax/wemeet-xdp-compat)（修改 `xdg-desktop-portal` 服务端源码）不同，本项目在**客户端**用 `LD_PRELOAD` 劫持 libdbus，无需替换或冻结系统 portal 包。
 
 ## 原理
 
